@@ -1,7 +1,7 @@
 {
   "name": "boneyard-js",
   "version": "1.6.1",
-  "description": "Pixel-perfect skeleton loading screens. Wrap your component in <Skeleton> and boneyard snapshots the real DOM layout — no manual descriptors, no configuration.",
+  "description": "Pixel-perfect skeleton loading screens. Wrap your component in <Skeleton> and boneyard snapshots the real DOM layout \u2014 no manual descriptors, no configuration.",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -27,7 +27,7 @@
     "bin"
   ],
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "test": "bun test",
     "prepublishOnly": "tsc"
   },
